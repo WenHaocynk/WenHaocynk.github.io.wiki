@@ -13,7 +13,7 @@
 ***
 
 > 职业资格证书
-* autocad
+* AUTOCAD (1级)
 * 电工IC卡
 * NSAC 可编程控制器PLC（初级）
 
